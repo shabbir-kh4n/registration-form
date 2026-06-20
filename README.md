@@ -278,8 +278,6 @@ vercel
 - [ ] Add multi-language support
 - [ ] Implement dark/light theme toggle
 
-**Made with ❤️ and 💪 for Fitness Enthusiasts**
-
 ⭐️ Star this repo if you found it helpful!
 
 </div>
